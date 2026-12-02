@@ -219,6 +219,14 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
   padding-left: 1.3rem;
   margin-bottom: 0.45rem;
 }
+.pink-list .sub {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-top: 0.1rem;
+}
+.pink-list li { margin-bottom: 0.7rem; }
 .pink-list li::before {
   content: "";
   position: absolute;
